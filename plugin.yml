@@ -1,0 +1,11 @@
+name: Patti
+version: 0.2.0
+main: it.patti.PattiPlugin
+api-version: '26.1'
+commands:
+  patto:
+    description: Proponi un patto
+    usage: /patto <giocatore> [giocatore-protetto]
+  colore:
+    description: Scegli il colore del tuo patto
+    usage: /colore
